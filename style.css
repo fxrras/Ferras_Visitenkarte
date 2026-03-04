@@ -1,0 +1,70 @@
+.profile-image {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+
+.link-icon {
+  height: 42px;
+}
+
+.map-icon {
+  height: 16px;
+}
+
+* {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 0px;
+}
+
+.card-main-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.card {
+  border-radius: 16px;
+  background-color: ghostwhite;
+  width: 250px;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  -webkit-box-shadow: 10px 10px 6px 0px rgba(219, 219, 219, 0.75);
+  -moz-box-shadow: 10px 10px 6px 0px rgba(219, 219, 219, 0.75);
+  box-shadow: 10px 10px 6px 0px rgba(219, 219, 219, 0.75);
+}
+.card-side-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  gap: 8px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.social-link-list {
+list-style-type: none;
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+padding: 0px;
+margin-top: 16px;
+}
+
+.link-icon:hover{
+    filter: drop-shadow(0 0 8px rgb(14, 14, 225))
+}
